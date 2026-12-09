@@ -5,13 +5,14 @@ OpenI 37.2 PPO League 训练包（DCU/海光 通用）
       + AutoTavern PPO 联赛训练器 + firestone 37.2 真人对局对手库（16k 条）
       + 黑赐已全部移除（引擎 {"preset":"37.2"}，dark_gift_uses=0）
 
-==== 挂载约定（与 openi_upload_v2 相同）====
-- 代码+热启动模型 repo → /data/model/
-- 数据集（firestone_372_library.jsonl）→ /data/dataset/
+==== 挂载约定 ====
+- 代码（本包，AutoTavern openi-bc 分支 openi_372_league/）→ 任务代码 / code 挂载
+- 数据集（firestone_372_library.jsonl）→ zhong180/tavern_dataset_37.2 → /data/dataset/
 - 输出 → /output/（训练结束自动上传）
 
 ==== 启动命令（OpenI 任务页）====
   cd /data/model/openi_372_league && python3 openi_league_train.py
+  （或代码目录按模板挂载路径调整；入口自动 fallback 到包内 data/）
 
 或模板参数方式（train_league_board_metax.py 兼容）：
   python3 openi_league_train.py --rounds 300 --games 32 --library /data/dataset/firestone_372_library.jsonl
