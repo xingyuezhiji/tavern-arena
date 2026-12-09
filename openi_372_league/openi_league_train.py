@@ -17,6 +17,7 @@ from __future__ import annotations
 import json
 import os
 import platform
+import re
 import shutil
 import subprocess
 import sys
@@ -56,9 +57,23 @@ def ensure_rust() -> None:
     cargo_home = Path(os.environ.get("CARGO_HOME", Path.home() / ".cargo"))
     os.environ["PATH"] = str(cargo_home / "bin") + os.pathsep + os.environ["PATH"]
     toolchain = os.environ.setdefault("RUSTUP_TOOLCHAIN", "1.98.1")
-    if shutil.which("rustc") and shutil.which("cargo"):
+    need_min = tuple(int(p) for p in os.environ.get("RUST_MIN_VERSION", "1.85").split(".")[:2])
+    have = None
+    probe = shutil.which("rustc")
+    if probe:
+        try:
+            out = subprocess.run([probe, "--version"], capture_output=True, text=True, check=False)
+            m = re.search(r"rustc (\d+)\.(\d+)", out.stdout)
+            if m:
+                have = (int(m.group(1)), int(m.group(2)))
+        except OSError:
+            have = None
+    if have is not None and have >= need_min and shutil.which("cargo"):
         subprocess.run(["rustc", "--version"], check=False)
         return
+    if have is not None:
+        log(f"system rustc {have[0]}.{have[1]} < required {need_min[0]}.{need_min[1]}; "
+            f"installing {toolchain} via rustup")
     mirrors = _default_rust_mirrors()
     if shutil.which("rustup") is None:
         arch = {"x86_64": "x86_64", "aarch64": "aarch64"}.get(platform.machine())
