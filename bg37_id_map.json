@@ -1,0 +1,1516 @@
+{
+ "meta": {
+  "source": "hearthstonejson latest enUS + fork preview overlay",
+  "preview_mapped": 297,
+  "preview_unmatched": [
+   [
+    "PREVIEW_300p",
+    "Strategic Edge"
+   ],
+   [
+    "PREVIEW_301p",
+    "Dawn of the Infinite"
+   ],
+   [
+    "PREVIEW_077",
+    "N'Zoth"
+   ],
+   [
+    "PREVIEW_078",
+    "Growing Ooze"
+   ]
+  ]
+ },
+ "real_to_preview": {
+  "BG37_314": {
+   "preview": "PREVIEW_001",
+   "name": "Ambitious Cannoneer"
+  },
+  "BG37_314_G": {
+   "preview": "PREVIEW_001_G",
+   "name": "Ambitious Cannoneer (golden)"
+  },
+  "BG37_864": {
+   "preview": "PREVIEW_002",
+   "name": "Ambitious Recruit"
+  },
+  "BG37_864_G": {
+   "preview": "PREVIEW_002_G",
+   "name": "Ambitious Recruit (golden)"
+  },
+  "BG37_023": {
+   "preview": "PREVIEW_003",
+   "name": "Bloodfin Scholar"
+  },
+  "BG37_023_G": {
+   "preview": "PREVIEW_003_G",
+   "name": "Bloodfin Scholar (golden)"
+  },
+  "BG37_180": {
+   "preview": "PREVIEW_004",
+   "name": "Bot Launcher"
+  },
+  "BG37_180_G": {
+   "preview": "PREVIEW_004_G",
+   "name": "Bot Launcher (golden)"
+  },
+  "BG37_038": {
+   "preview": "PREVIEW_005",
+   "name": "Brutal Bristlethorn"
+  },
+  "BG37_038_G": {
+   "preview": "PREVIEW_005_G",
+   "name": "Brutal Bristlethorn (golden)"
+  },
+  "BG37_886": {
+   "preview": "PREVIEW_006",
+   "name": "Crafty Cookfire"
+  },
+  "BG37_886_G": {
+   "preview": "PREVIEW_006_G",
+   "name": "Crafty Cookfire (golden)"
+  },
+  "BG37_231": {
+   "preview": "PREVIEW_007",
+   "name": "Crooked Banker"
+  },
+  "BG37_231_G": {
+   "preview": "PREVIEW_007_G",
+   "name": "Crooked Banker (golden)"
+  },
+  "BG37_042": {
+   "preview": "PREVIEW_008",
+   "name": "Crypt Crawler"
+  },
+  "BG37_042_G": {
+   "preview": "PREVIEW_008_G",
+   "name": "Crypt Crawler (golden)"
+  },
+  "BG37_321": {
+   "preview": "PREVIEW_009",
+   "name": "Cunning Chameleon"
+  },
+  "BG37_321_G": {
+   "preview": "PREVIEW_009_G",
+   "name": "Cunning Chameleon (golden)"
+  },
+  "BG37_238": {
+   "preview": "PREVIEW_010",
+   "name": "Cut-rate Crewman"
+  },
+  "BG37_238_G": {
+   "preview": "PREVIEW_010_G",
+   "name": "Cut-rate Crewman (golden)"
+  },
+  "BG37_035": {
+   "preview": "PREVIEW_011",
+   "name": "Dauntless Adventurer"
+  },
+  "BG37_035_G": {
+   "preview": "PREVIEW_011_G",
+   "name": "Dauntless Adventurer (golden)"
+  },
+  "BG37_182": {
+   "preview": "PREVIEW_012",
+   "name": "Defense Mechanism"
+  },
+  "BG37_182_G": {
+   "preview": "PREVIEW_012_G",
+   "name": "Defense Mechanism (golden)"
+  },
+  "BG37_888": {
+   "preview": "PREVIEW_013",
+   "name": "Desert Duelist"
+  },
+  "BG37_888_G": {
+   "preview": "PREVIEW_013_G",
+   "name": "Desert Duelist (golden)"
+  },
+  "BG37_887": {
+   "preview": "PREVIEW_014",
+   "name": "Driftaway Djinni"
+  },
+  "BG37_887_G": {
+   "preview": "PREVIEW_014_G",
+   "name": "Driftaway Djinni (golden)"
+  },
+  "BG37_318": {
+   "preview": "PREVIEW_015",
+   "name": "Eclectic Musician"
+  },
+  "BG37_318_G": {
+   "preview": "PREVIEW_015_G",
+   "name": "Eclectic Musician (golden)"
+  },
+  "BG37_016": {
+   "preview": "PREVIEW_016",
+   "name": "Effusive Dancer"
+  },
+  "BG37_016_G": {
+   "preview": "PREVIEW_016_G",
+   "name": "Effusive Dancer (golden)"
+  },
+  "BG37_328": {
+   "preview": "PREVIEW_017",
+   "name": "Elder Moonbeast"
+  },
+  "BG37_328_G": {
+   "preview": "PREVIEW_017_G",
+   "name": "Elder Moonbeast (golden)"
+  },
+  "BG37_050": {
+   "preview": "PREVIEW_018",
+   "name": "Erupting Eyestalk"
+  },
+  "BG37_050_G": {
+   "preview": "PREVIEW_018_G",
+   "name": "Erupting Eyestalk (golden)"
+  },
+  "BG37_512": {
+   "preview": "PREVIEW_019",
+   "name": "Faceless Necromancer"
+  },
+  "BG37_512_G": {
+   "preview": "PREVIEW_019_G",
+   "name": "Faceless Necromancer (golden)"
+  },
+  "BG37_326": {
+   "preview": "PREVIEW_020",
+   "name": "Flying Monkey"
+  },
+  "BG37_326_G": {
+   "preview": "PREVIEW_020_G",
+   "name": "Flying Monkey (golden)"
+  },
+  "BG37_033": {
+   "preview": "PREVIEW_021",
+   "name": "Freedom Fighter"
+  },
+  "BG37_033_G": {
+   "preview": "PREVIEW_021_G",
+   "name": "Freedom Fighter (golden)"
+  },
+  "BG37_009": {
+   "preview": "PREVIEW_022",
+   "name": "Future Fighter"
+  },
+  "BG37_009_G": {
+   "preview": "PREVIEW_022_G",
+   "name": "Future Fighter (golden)"
+  },
+  "BG37_022": {
+   "preview": "PREVIEW_023",
+   "name": "Gorloc Gardener"
+  },
+  "BG37_022_G": {
+   "preview": "PREVIEW_023_G",
+   "name": "Gorloc Gardener (golden)"
+  },
+  "BG37_870": {
+   "preview": "PREVIEW_024",
+   "name": "Graveyard Skulker"
+  },
+  "BG37_870_G": {
+   "preview": "PREVIEW_024_G",
+   "name": "Graveyard Skulker (golden)"
+  },
+  "BG37_327": {
+   "preview": "PREVIEW_025",
+   "name": "Great Direwolf"
+  },
+  "BG37_327_G": {
+   "preview": "PREVIEW_025_G",
+   "name": "Great Direwolf (golden)"
+  },
+  "BG37_322": {
+   "preview": "PREVIEW_026",
+   "name": "Great Wolf Cub"
+  },
+  "BG37_322_G": {
+   "preview": "PREVIEW_026_G",
+   "name": "Great Wolf Cub (golden)"
+  },
+  "BG37_863": {
+   "preview": "PREVIEW_027",
+   "name": "Greymist Infiltrator"
+  },
+  "BG37_863_G": {
+   "preview": "PREVIEW_027_G",
+   "name": "Greymist Infiltrator (golden)"
+  },
+  "BG37_019": {
+   "preview": "PREVIEW_028",
+   "name": "Hammer Hero"
+  },
+  "BG37_019_G": {
+   "preview": "PREVIEW_028_G",
+   "name": "Hammer Hero (golden)"
+  },
+  "BG37_005": {
+   "preview": "PREVIEW_029",
+   "name": "Hardy Felhound"
+  },
+  "BG37_005_G": {
+   "preview": "PREVIEW_029_G",
+   "name": "Hardy Felhound (golden)"
+  },
+  "BG37_031": {
+   "preview": "PREVIEW_030",
+   "name": "Hostile Haggler"
+  },
+  "BG37_031_G": {
+   "preview": "PREVIEW_030_G",
+   "name": "Hostile Haggler (golden)"
+  },
+  "BG37_008": {
+   "preview": "PREVIEW_031",
+   "name": "Imp-erial"
+  },
+  "BG37_008_G": {
+   "preview": "PREVIEW_031_G",
+   "name": "Imp-erial (golden)"
+  },
+  "BG37_014": {
+   "preview": "PREVIEW_032",
+   "name": "Land Upheaver"
+  },
+  "BG37_014_G": {
+   "preview": "PREVIEW_032_G",
+   "name": "Land Upheaver (golden)"
+  },
+  "BG37_178": {
+   "preview": "PREVIEW_033",
+   "name": "Light Generator"
+  },
+  "BG37_178_G": {
+   "preview": "PREVIEW_033_G",
+   "name": "Light Generator (golden)"
+  },
+  "BG37_324": {
+   "preview": "PREVIEW_034",
+   "name": "Loti, Devilsaur Form"
+  },
+  "BG37_324_G": {
+   "preview": "PREVIEW_034_G",
+   "name": "Loti, Devilsaur Form (golden)"
+  },
+  "BG37_510": {
+   "preview": "PREVIEW_035",
+   "name": "Merciless Warden"
+  },
+  "BG37_510_G": {
+   "preview": "PREVIEW_035_G",
+   "name": "Merciless Warden (golden)"
+  },
+  "BG37_006": {
+   "preview": "PREVIEW_036",
+   "name": "Nonchalant Napper"
+  },
+  "BG37_006_G": {
+   "preview": "PREVIEW_036_G",
+   "name": "Nonchalant Napper (golden)"
+  },
+  "BG37_001": {
+   "preview": "PREVIEW_037",
+   "name": "Obsessive Artisan"
+  },
+  "BG37_001_G": {
+   "preview": "PREVIEW_037_G",
+   "name": "Obsessive Artisan (golden)"
+  },
+  "BG37_514": {
+   "preview": "PREVIEW_038",
+   "name": "Ominous Ooze"
+  },
+  "BG37_514_G": {
+   "preview": "PREVIEW_038_G",
+   "name": "Ominous Ooze (golden)"
+  },
+  "BG37_110": {
+   "preview": "PREVIEW_039",
+   "name": "Ossifier"
+  },
+  "BG37_110_G": {
+   "preview": "PREVIEW_039_G",
+   "name": "Ossifier (golden)"
+  },
+  "BG37_007": {
+   "preview": "PREVIEW_040",
+   "name": "Pain Promoter"
+  },
+  "BG37_007_G": {
+   "preview": "PREVIEW_040_G",
+   "name": "Pain Promoter (golden)"
+  },
+  "BG37_041": {
+   "preview": "PREVIEW_041",
+   "name": "Patrolling Gargoyle"
+  },
+  "BG37_041_G": {
+   "preview": "PREVIEW_041_G",
+   "name": "Patrolling Gargoyle (golden)"
+  },
+  "BG37_400": {
+   "preview": "PREVIEW_042",
+   "name": "Patron Gatherer"
+  },
+  "BG37_400_G": {
+   "preview": "PREVIEW_042_G",
+   "name": "Patron Gatherer (golden)"
+  },
+  "BG37_018": {
+   "preview": "PREVIEW_043",
+   "name": "Prototype Builder"
+  },
+  "BG37_018_G": {
+   "preview": "PREVIEW_043_G",
+   "name": "Prototype Builder (golden)"
+  },
+  "BG37_323": {
+   "preview": "PREVIEW_044",
+   "name": "Ribbiting Magician"
+  },
+  "BG37_323_G": {
+   "preview": "PREVIEW_044_G",
+   "name": "Ribbiting Magician (golden)"
+  },
+  "BG37_232": {
+   "preview": "PREVIEW_045",
+   "name": "Ruthless Pursuer"
+  },
+  "BG37_232_G": {
+   "preview": "PREVIEW_045_G",
+   "name": "Ruthless Pursuer (golden)"
+  },
+  "BG37_039": {
+   "preview": "PREVIEW_046",
+   "name": "Saronite Colossus"
+  },
+  "BG37_039_G": {
+   "preview": "PREVIEW_046_G",
+   "name": "Saronite Colossus (golden)"
+  },
+  "BG37_011": {
+   "preview": "PREVIEW_047",
+   "name": "Scaled Sovereign"
+  },
+  "BG37_011_G": {
+   "preview": "PREVIEW_047_G",
+   "name": "Scaled Sovereign (golden)"
+  },
+  "BG37_871": {
+   "preview": "PREVIEW_048",
+   "name": "Scaretaker"
+  },
+  "BG37_871_G": {
+   "preview": "PREVIEW_048_G",
+   "name": "Scaretaker (golden)"
+  },
+  "BG37_876": {
+   "preview": "PREVIEW_049",
+   "name": "Shackled Shade"
+  },
+  "BG37_876_G": {
+   "preview": "PREVIEW_049_G",
+   "name": "Shackled Shade (golden)"
+  },
+  "BG37_052": {
+   "preview": "PREVIEW_050",
+   "name": "Shambling Shadowfiend"
+  },
+  "BG37_052_G": {
+   "preview": "PREVIEW_050_G",
+   "name": "Shambling Shadowfiend (golden)"
+  },
+  "BG37_521": {
+   "preview": "PREVIEW_051",
+   "name": "Sickly Ooze"
+  },
+  "BG37_521_G": {
+   "preview": "PREVIEW_051_G",
+   "name": "Sickly Ooze (golden)"
+  },
+  "BG37_862": {
+   "preview": "PREVIEW_052",
+   "name": "Squirky"
+  },
+  "BG37_862_G": {
+   "preview": "PREVIEW_052_G",
+   "name": "Squirky (golden)"
+  },
+  "BG37_173": {
+   "preview": "PREVIEW_053",
+   "name": "Surging Sanctifier"
+  },
+  "BG37_173_G": {
+   "preview": "PREVIEW_053_G",
+   "name": "Surging Sanctifier (golden)"
+  },
+  "BG37_049": {
+   "preview": "PREVIEW_054",
+   "name": "Tainted Tormentor"
+  },
+  "BG37_049_G": {
+   "preview": "PREVIEW_054_G",
+   "name": "Tainted Tormentor (golden)"
+  },
+  "BG37_312": {
+   "preview": "PREVIEW_055",
+   "name": "Temple Keeper"
+  },
+  "BG37_312_G": {
+   "preview": "PREVIEW_055_G",
+   "name": "Temple Keeper (golden)"
+  },
+  "BG37_037": {
+   "preview": "PREVIEW_056",
+   "name": "Tenacious Thorn-witch"
+  },
+  "BG37_037_G": {
+   "preview": "PREVIEW_056_G",
+   "name": "Tenacious Thorn-witch (golden)"
+  },
+  "BG37_013": {
+   "preview": "PREVIEW_057",
+   "name": "Thunder Knight"
+  },
+  "BG37_013_G": {
+   "preview": "PREVIEW_057_G",
+   "name": "Thunder Knight (golden)"
+  },
+  "BG37_304": {
+   "preview": "PREVIEW_058",
+   "name": "Timeless Mount"
+  },
+  "BG37_304_G": {
+   "preview": "PREVIEW_058_G",
+   "name": "Timeless Mount (golden)"
+  },
+  "BG37_015": {
+   "preview": "PREVIEW_059",
+   "name": "Tsunami Surfer"
+  },
+  "BG37_015_G": {
+   "preview": "PREVIEW_059_G",
+   "name": "Tsunami Surfer (golden)"
+  },
+  "BG37_012": {
+   "preview": "PREVIEW_060",
+   "name": "Twilight Traverser"
+  },
+  "BG37_012_G": {
+   "preview": "PREVIEW_060_G",
+   "name": "Twilight Traverser (golden)"
+  },
+  "BG37_330": {
+   "preview": "PREVIEW_061",
+   "name": "U'cha the Mighty"
+  },
+  "BG37_330_G": {
+   "preview": "PREVIEW_061_G",
+   "name": "U'cha the Mighty (golden)"
+  },
+  "BG37_051": {
+   "preview": "PREVIEW_062",
+   "name": "Underrot Infestor"
+  },
+  "BG37_051_G": {
+   "preview": "PREVIEW_062_G",
+   "name": "Underrot Infestor (golden)"
+  },
+  "BG37_054": {
+   "preview": "PREVIEW_063",
+   "name": "Vindictive Preacher"
+  },
+  "BG37_054_G": {
+   "preview": "PREVIEW_063_G",
+   "name": "Vindictive Preacher (golden)"
+  },
+  "BG37_034": {
+   "preview": "PREVIEW_064",
+   "name": "Voidtouched Geopriestess"
+  },
+  "BG37_034_G": {
+   "preview": "PREVIEW_064_G",
+   "name": "Voidtouched Geopriestess (golden)"
+  },
+  "BG37_883": {
+   "preview": "PREVIEW_065",
+   "name": "Wave Watcher"
+  },
+  "BG37_883_G": {
+   "preview": "PREVIEW_065_G",
+   "name": "Wave Watcher (golden)"
+  },
+  "BG37_325": {
+   "preview": "PREVIEW_066",
+   "name": "Young Mukla"
+  },
+  "BG37_325_G": {
+   "preview": "PREVIEW_066_G",
+   "name": "Young Mukla (golden)"
+  },
+  "BG37_894": {
+   "preview": "PREVIEW_067",
+   "name": "Command the Elements"
+  },
+  "BG37_311": {
+   "preview": "PREVIEW_068",
+   "name": "Dragonstorm"
+  },
+  "BG37_320": {
+   "preview": "PREVIEW_069",
+   "name": "Goldrinn's Blessing"
+  },
+  "BG37_893": {
+   "preview": "PREVIEW_070",
+   "name": "Invocation of Air"
+  },
+  "BG37_891": {
+   "preview": "PREVIEW_071",
+   "name": "Invocation of Earth"
+  },
+  "BG37_892": {
+   "preview": "PREVIEW_072",
+   "name": "Invocation of Fire"
+  },
+  "BG37_890": {
+   "preview": "PREVIEW_073",
+   "name": "Invocation of Water"
+  },
+  "BG37_901": {
+   "preview": "PREVIEW_074",
+   "name": "Tumultuous Growth"
+  },
+  "BG37_900": {
+   "preview": "PREVIEW_075",
+   "name": "Unholy Ritual"
+  },
+  "BG37_330_Gt": {
+   "preview": "PREVIEW_061t",
+   "name": "Monkey"
+  },
+  "BG37_HeroPowerSpell_003": {
+   "preview": "PREVIEW_101",
+   "name": "Power of Buttons"
+  },
+  "BG37_HeroPowerSpell_001": {
+   "preview": "PREVIEW_102",
+   "name": "Power of Clocksworth"
+  },
+  "BG37_HeroPowerSpell_004": {
+   "preview": "PREVIEW_103",
+   "name": "Power of Murozond"
+  },
+  "BG37_HeroPowerSpell_000": {
+   "preview": "PREVIEW_104",
+   "name": "Power of Snake Eyes"
+  },
+  "BG37_HeroPowerSpell_005": {
+   "preview": "PREVIEW_105",
+   "name": "Power of Zerek"
+  },
+  "BG37_Giant_911": {
+   "preview": "PREVIEW_106",
+   "name": "Timewarped Amalgam of the Deep"
+  },
+  "BG37_Giant_911_G": {
+   "preview": "PREVIEW_106_G",
+   "name": "Timewarped Amalgam of the Deep (golden)"
+  },
+  "BG37_Giant_304": {
+   "preview": "PREVIEW_107",
+   "name": "Timewarped Assistant"
+  },
+  "BG37_Giant_304_G": {
+   "preview": "PREVIEW_107_G",
+   "name": "Timewarped Assistant (golden)"
+  },
+  "BG37_Giant_836": {
+   "preview": "PREVIEW_108",
+   "name": "Timewarped Avalanche Caller"
+  },
+  "BG37_Giant_836_G": {
+   "preview": "PREVIEW_108_G",
+   "name": "Timewarped Avalanche Caller (golden)"
+  },
+  "BG37_Giant_230": {
+   "preview": "PREVIEW_109",
+   "name": "Timewarped Breakout"
+  },
+  "BG37_Giant_230_G": {
+   "preview": "PREVIEW_109_G",
+   "name": "Timewarped Breakout (golden)"
+  },
+  "BG37_Giant_891": {
+   "preview": "PREVIEW_110",
+   "name": "Timewarped Clan Trainer"
+  },
+  "BG37_Giant_891_G": {
+   "preview": "PREVIEW_110_G",
+   "name": "Timewarped Clan Trainer (golden)"
+  },
+  "BG37_Giant_806": {
+   "preview": "PREVIEW_111",
+   "name": "Timewarped Contortionist"
+  },
+  "BG37_Giant_806_G": {
+   "preview": "PREVIEW_111_G",
+   "name": "Timewarped Contortionist (golden)"
+  },
+  "BG37_Giant_302": {
+   "preview": "PREVIEW_112",
+   "name": "Timewarped Cub"
+  },
+  "BG37_Giant_302_G": {
+   "preview": "PREVIEW_112_G",
+   "name": "Timewarped Cub (golden)"
+  },
+  "BG37_516": {
+   "preview": "PREVIEW_113",
+   "name": "Timewarped Cutlassier"
+  },
+  "BG37_516_G": {
+   "preview": "PREVIEW_113_G",
+   "name": "Timewarped Cutlassier (golden)"
+  },
+  "BG37_Giant_523": {
+   "preview": "PREVIEW_114",
+   "name": "Timewarped Duke"
+  },
+  "BG37_Giant_523_G": {
+   "preview": "PREVIEW_114_G",
+   "name": "Timewarped Duke (golden)"
+  },
+  "BG37_Giant_301": {
+   "preview": "PREVIEW_115",
+   "name": "Timewarped Fruit Vendor"
+  },
+  "BG37_Giant_301_G": {
+   "preview": "PREVIEW_115_G",
+   "name": "Timewarped Fruit Vendor (golden)"
+  },
+  "BG37_Giant_825": {
+   "preview": "PREVIEW_116",
+   "name": "Timewarped Graverobber"
+  },
+  "BG37_Giant_825_G": {
+   "preview": "PREVIEW_116_G",
+   "name": "Timewarped Graverobber (golden)"
+  },
+  "BG37_Giant_910": {
+   "preview": "PREVIEW_117",
+   "name": "Timewarped Holmes"
+  },
+  "BG37_Giant_910_G": {
+   "preview": "PREVIEW_117_G",
+   "name": "Timewarped Holmes (golden)"
+  },
+  "BG37_Giant_899": {
+   "preview": "PREVIEW_118",
+   "name": "Timewarped Morchie"
+  },
+  "BG37_Giant_899_G": {
+   "preview": "PREVIEW_118_G",
+   "name": "Timewarped Morchie (golden)"
+  },
+  "BG37_170": {
+   "preview": "PREVIEW_119",
+   "name": "Timewarped Muscle-o-Tron"
+  },
+  "BG37_170_G": {
+   "preview": "PREVIEW_119_G",
+   "name": "Timewarped Muscle-o-Tron (golden)"
+  },
+  "BG37_Giant_805": {
+   "preview": "PREVIEW_120",
+   "name": "Timewarped Mycologist"
+  },
+  "BG37_Giant_805_G": {
+   "preview": "PREVIEW_120_G",
+   "name": "Timewarped Mycologist (golden)"
+  },
+  "BG37_Giant_520": {
+   "preview": "PREVIEW_121",
+   "name": "Timewarped Necromancer"
+  },
+  "BG37_Giant_520_G": {
+   "preview": "PREVIEW_121_G",
+   "name": "Timewarped Necromancer (golden)"
+  },
+  "BG37_Giant_835": {
+   "preview": "PREVIEW_122",
+   "name": "Timewarped Outpourer"
+  },
+  "BG37_Giant_835_G": {
+   "preview": "PREVIEW_122_G",
+   "name": "Timewarped Outpourer (golden)"
+  },
+  "BG37_Giant_305": {
+   "preview": "PREVIEW_123",
+   "name": "Timewarped Picky Eater"
+  },
+  "BG37_Giant_305_G": {
+   "preview": "PREVIEW_123_G",
+   "name": "Timewarped Picky Eater (golden)"
+  },
+  "BG37_Giant_880": {
+   "preview": "PREVIEW_124",
+   "name": "Timewarped Piggy Bank"
+  },
+  "BG37_Giant_815": {
+   "preview": "PREVIEW_125",
+   "name": "Timewarped Prophet of the Boar"
+  },
+  "BG37_Giant_815_G": {
+   "preview": "PREVIEW_125_G",
+   "name": "Timewarped Prophet of the Boar (golden)"
+  },
+  "BG37_Giant_170": {
+   "preview": "PREVIEW_126",
+   "name": "Timewarped Recyclebot"
+  },
+  "BG37_Giant_170_G": {
+   "preview": "PREVIEW_126_G",
+   "name": "Timewarped Recyclebot (golden)"
+  },
+  "BG37_Giant_896": {
+   "preview": "PREVIEW_127",
+   "name": "Timewarped Reflector"
+  },
+  "BG37_Giant_896_G": {
+   "preview": "PREVIEW_127_G",
+   "name": "Timewarped Reflector (golden)"
+  },
+  "BG37_Giant_306": {
+   "preview": "PREVIEW_128",
+   "name": "Timewarped Reverber Drake"
+  },
+  "BG37_Giant_306_G": {
+   "preview": "PREVIEW_128_G",
+   "name": "Timewarped Reverber Drake (golden)"
+  },
+  "BG37_Giant_524": {
+   "preview": "PREVIEW_129",
+   "name": "Timewarped Rot"
+  },
+  "BG37_Giant_524_G": {
+   "preview": "PREVIEW_129_G",
+   "name": "Timewarped Rot (golden)"
+  },
+  "BG37_Giant_300": {
+   "preview": "PREVIEW_130",
+   "name": "Timewarped Rylak"
+  },
+  "BG37_Giant_300_G": {
+   "preview": "PREVIEW_130_G",
+   "name": "Timewarped Rylak (golden)"
+  },
+  "BG37_Giant_816": {
+   "preview": "PREVIEW_131",
+   "name": "Timewarped Scrapsmith"
+  },
+  "BG37_Giant_816_G": {
+   "preview": "PREVIEW_131_G",
+   "name": "Timewarped Scrapsmith (golden)"
+  },
+  "BG37_Giant_521": {
+   "preview": "PREVIEW_132",
+   "name": "Timewarped Soldier"
+  },
+  "BG37_Giant_521_G": {
+   "preview": "PREVIEW_132_G",
+   "name": "Timewarped Soldier (golden)"
+  },
+  "BG37_Giant_895": {
+   "preview": "PREVIEW_133",
+   "name": "Timewarped Sr. Scout"
+  },
+  "BG37_Giant_895_G": {
+   "preview": "PREVIEW_133_G",
+   "name": "Timewarped Sr. Scout (golden)"
+  },
+  "BG37_Giant_882": {
+   "preview": "PREVIEW_134",
+   "name": "Timewarped Telescope"
+  },
+  "BG37_Giant_307": {
+   "preview": "PREVIEW_135",
+   "name": "Timewarped Traverser"
+  },
+  "BG37_Giant_307_G": {
+   "preview": "PREVIEW_135_G",
+   "name": "Timewarped Traverser (golden)"
+  },
+  "BG37_Giant_525": {
+   "preview": "PREVIEW_136",
+   "name": "Timewarped Tumor"
+  },
+  "BG37_Giant_525_G": {
+   "preview": "PREVIEW_136_G",
+   "name": "Timewarped Tumor (golden)"
+  },
+  "BG37_Giant_522": {
+   "preview": "PREVIEW_137",
+   "name": "Timewarped Willbreaker"
+  },
+  "BG37_Giant_522_G": {
+   "preview": "PREVIEW_137_G",
+   "name": "Timewarped Willbreaker (golden)"
+  },
+  "BG37_Giant_900": {
+   "preview": "PREVIEW_201",
+   "name": "Timewarped Amalgadon"
+  },
+  "BG37_Giant_900_G": {
+   "preview": "PREVIEW_201_G",
+   "name": "Timewarped Amalgadon (golden)"
+  },
+  "BG37_Giant_901": {
+   "preview": "PREVIEW_202",
+   "name": "Timewarped Ball of Minions"
+  },
+  "BG37_Giant_901_G": {
+   "preview": "PREVIEW_202_G",
+   "name": "Timewarped Ball of Minions (golden)"
+  },
+  "BG37_Giant_532": {
+   "preview": "PREVIEW_203",
+   "name": "Timewarped Bronze Gatekeeper"
+  },
+  "BG37_Giant_532_G": {
+   "preview": "PREVIEW_203_G",
+   "name": "Timewarped Bronze Gatekeeper (golden)"
+  },
+  "BG37_Giant_172": {
+   "preview": "PREVIEW_204",
+   "name": "Timewarped Bubblebot"
+  },
+  "BG37_Giant_172_G": {
+   "preview": "PREVIEW_204_G",
+   "name": "Timewarped Bubblebot (golden)"
+  },
+  "BG37_Giant_303": {
+   "preview": "PREVIEW_205",
+   "name": "Timewarped Cage Gnawer"
+  },
+  "BG37_Giant_303_G": {
+   "preview": "PREVIEW_205_G",
+   "name": "Timewarped Cage Gnawer (golden)"
+  },
+  "BG37_Giant_533": {
+   "preview": "PREVIEW_206",
+   "name": "Timewarped Clunker"
+  },
+  "BG37_Giant_533_G": {
+   "preview": "PREVIEW_206_G",
+   "name": "Timewarped Clunker (golden)"
+  },
+  "BG37_Giant_231": {
+   "preview": "PREVIEW_207",
+   "name": "Timewarped Concierge"
+  },
+  "BG37_Giant_231_G": {
+   "preview": "PREVIEW_207_G",
+   "name": "Timewarped Concierge (golden)"
+  },
+  "BG37_Giant_528": {
+   "preview": "PREVIEW_208",
+   "name": "Timewarped Converter"
+  },
+  "BG37_Giant_528_G": {
+   "preview": "PREVIEW_208_G",
+   "name": "Timewarped Converter (golden)"
+  },
+  "BG37_Giant_232": {
+   "preview": "PREVIEW_209",
+   "name": "Timewarped Deliverer"
+  },
+  "BG37_Giant_232_G": {
+   "preview": "PREVIEW_209_G",
+   "name": "Timewarped Deliverer (golden)"
+  },
+  "BG37_Giant_811": {
+   "preview": "PREVIEW_210",
+   "name": "Timewarped Endurer"
+  },
+  "BG37_Giant_811_G": {
+   "preview": "PREVIEW_210_G",
+   "name": "Timewarped Endurer (golden)"
+  },
+  "BG37_Giant_401": {
+   "preview": "PREVIEW_211",
+   "name": "Timewarped Engineer"
+  },
+  "BG37_Giant_401_G": {
+   "preview": "PREVIEW_211_G",
+   "name": "Timewarped Engineer (golden)"
+  },
+  "BG37_Giant_534": {
+   "preview": "PREVIEW_212",
+   "name": "Timewarped Eye of Go'rath"
+  },
+  "BG37_Giant_534_G": {
+   "preview": "PREVIEW_212_G",
+   "name": "Timewarped Eye of Go'rath (golden)"
+  },
+  "BG37_Giant_810": {
+   "preview": "PREVIEW_213",
+   "name": "Timewarped Flat Tusk"
+  },
+  "BG37_Giant_810_G": {
+   "preview": "PREVIEW_213_G",
+   "name": "Timewarped Flat Tusk (golden)"
+  },
+  "BG37_Giant_885": {
+   "preview": "PREVIEW_214",
+   "name": "Timewarped Fuel"
+  },
+  "BG37_Giant_402": {
+   "preview": "PREVIEW_215",
+   "name": "Timewarped Future Fighter"
+  },
+  "BG37_Giant_402_G": {
+   "preview": "PREVIEW_215_G",
+   "name": "Timewarped Future Fighter (golden)"
+  },
+  "BG37_Giant_812": {
+   "preview": "PREVIEW_216",
+   "name": "Timewarped Gem Smuggler"
+  },
+  "BG37_Giant_812_G": {
+   "preview": "PREVIEW_216_G",
+   "name": "Timewarped Gem Smuggler (golden)"
+  },
+  "BG37_176": {
+   "preview": "PREVIEW_217",
+   "name": "Timewarped Hardlight"
+  },
+  "BG37_176_G": {
+   "preview": "PREVIEW_217_G",
+   "name": "Timewarped Hardlight (golden)"
+  },
+  "BG37_Giant_500": {
+   "preview": "PREVIEW_218",
+   "name": "Timewarped Huhuran"
+  },
+  "BG37_Giant_500_G": {
+   "preview": "PREVIEW_218_G",
+   "name": "Timewarped Huhuran (golden)"
+  },
+  "BG37_Giant_526": {
+   "preview": "PREVIEW_219",
+   "name": "Timewarped K'Thir"
+  },
+  "BG37_Giant_526_G": {
+   "preview": "PREVIEW_219_G",
+   "name": "Timewarped K'Thir (golden)"
+  },
+  "BG37_Giant_233": {
+   "preview": "PREVIEW_220",
+   "name": "Timewarped Looter"
+  },
+  "BG37_Giant_233_G": {
+   "preview": "PREVIEW_220_G",
+   "name": "Timewarped Looter (golden)"
+  },
+  "BG37_181": {
+   "preview": "PREVIEW_221",
+   "name": "Timewarped Mecherel"
+  },
+  "BG37_181_G": {
+   "preview": "PREVIEW_221_G",
+   "name": "Timewarped Mecherel (golden)"
+  },
+  "BG37_Giant_826": {
+   "preview": "PREVIEW_222",
+   "name": "Timewarped Mirror Mage"
+  },
+  "BG37_Giant_826_G": {
+   "preview": "PREVIEW_222_G",
+   "name": "Timewarped Mirror Mage (golden)"
+  },
+  "BG37_Giant_502": {
+   "preview": "PREVIEW_223",
+   "name": "Timewarped Mosher"
+  },
+  "BG37_Giant_502_G": {
+   "preview": "PREVIEW_223_G",
+   "name": "Timewarped Mosher (golden)"
+  },
+  "BG37_Giant_400": {
+   "preview": "PREVIEW_224",
+   "name": "Timewarped Mount"
+  },
+  "BG37_Giant_400_G": {
+   "preview": "PREVIEW_224_G",
+   "name": "Timewarped Mount (golden)"
+  },
+  "BG37_Giant_893": {
+   "preview": "PREVIEW_225",
+   "name": "Timewarped Murozond"
+  },
+  "BG37_Giant_893_G": {
+   "preview": "PREVIEW_225_G",
+   "name": "Timewarped Murozond (golden)"
+  },
+  "BG37_Giant_831": {
+   "preview": "PREVIEW_226",
+   "name": "Timewarped Nether Construct"
+  },
+  "BG37_Giant_831_G": {
+   "preview": "PREVIEW_226_G",
+   "name": "Timewarped Nether Construct (golden)"
+  },
+  "BG37_Giant_822": {
+   "preview": "PREVIEW_227",
+   "name": "Timewarped Nightmare"
+  },
+  "BG37_Giant_822_G": {
+   "preview": "PREVIEW_227_G",
+   "name": "Timewarped Nightmare (golden)"
+  },
+  "BG37_Giant_894": {
+   "preview": "PREVIEW_228",
+   "name": "Timewarped Phalanx"
+  },
+  "BG37_Giant_894_G": {
+   "preview": "PREVIEW_228_G",
+   "name": "Timewarped Phalanx (golden)"
+  },
+  "BG37_515": {
+   "preview": "PREVIEW_229",
+   "name": "Timewarped Replicator"
+  },
+  "BG37_515_G": {
+   "preview": "PREVIEW_229_G",
+   "name": "Timewarped Replicator (golden)"
+  },
+  "BG37_Giant_886": {
+   "preview": "PREVIEW_230",
+   "name": "Timewarped Rite of Atrocity"
+  },
+  "BG37_Giant_823": {
+   "preview": "PREVIEW_231",
+   "name": "Timewarped Sabercat"
+  },
+  "BG37_Giant_823_G": {
+   "preview": "PREVIEW_231_G",
+   "name": "Timewarped Sabercat (golden)"
+  },
+  "BG37_Giant_171": {
+   "preview": "PREVIEW_232",
+   "name": "Timewarped Sanctifier"
+  },
+  "BG37_Giant_171_G": {
+   "preview": "PREVIEW_232_G",
+   "name": "Timewarped Sanctifier (golden)"
+  },
+  "BG37_Giant_820": {
+   "preview": "PREVIEW_233",
+   "name": "Timewarped Sergeant"
+  },
+  "BG37_Giant_820_G": {
+   "preview": "PREVIEW_233_G",
+   "name": "Timewarped Sergeant (golden)"
+  },
+  "BG37_Giant_801": {
+   "preview": "PREVIEW_234",
+   "name": "Timewarped Slinger"
+  },
+  "BG37_Giant_801_G": {
+   "preview": "PREVIEW_234_G",
+   "name": "Timewarped Slinger (golden)"
+  },
+  "BG37_Giant_531": {
+   "preview": "PREVIEW_235",
+   "name": "Timewarped Spawn of N'Zoth"
+  },
+  "BG37_Giant_531_G": {
+   "preview": "PREVIEW_235_G",
+   "name": "Timewarped Spawn of N'Zoth (golden)"
+  },
+  "BG37_Giant_889": {
+   "preview": "PREVIEW_236",
+   "name": "Timewarped Story"
+  },
+  "BG37_Giant_535": {
+   "preview": "PREVIEW_237",
+   "name": "Timewarped Sweet Tooth"
+  },
+  "BG37_Giant_535_G": {
+   "preview": "PREVIEW_237_G",
+   "name": "Timewarped Sweet Tooth (golden)"
+  },
+  "BG37_Giant_503": {
+   "preview": "PREVIEW_238",
+   "name": "Timewarped Terrorguard"
+  },
+  "BG37_Giant_503_G": {
+   "preview": "PREVIEW_238_G",
+   "name": "Timewarped Terrorguard (golden)"
+  },
+  "BG37_Giant_830": {
+   "preview": "PREVIEW_239",
+   "name": "Timewarped Thunder Knight"
+  },
+  "BG37_Giant_830_G": {
+   "preview": "PREVIEW_239_G",
+   "name": "Timewarped Thunder Knight (golden)"
+  },
+  "BG37_Giant_897": {
+   "preview": "PREVIEW_240",
+   "name": "Timewarped Tickatus"
+  },
+  "BG37_Giant_897_G": {
+   "preview": "PREVIEW_240_G",
+   "name": "Timewarped Tickatus (golden)"
+  },
+  "BG37_Giant_902": {
+   "preview": "PREVIEW_241",
+   "name": "Timewarped Tour Group"
+  },
+  "BG37_Giant_902_G": {
+   "preview": "PREVIEW_241_G",
+   "name": "Timewarped Tour Group (golden)"
+  },
+  "BG37_Giant_529": {
+   "preview": "PREVIEW_242",
+   "name": "Timewarped Voidpriest"
+  },
+  "BG37_Giant_529_G": {
+   "preview": "PREVIEW_242_G",
+   "name": "Timewarped Voidpriest (golden)"
+  },
+  "BG37_Giant_892": {
+   "preview": "PREVIEW_243",
+   "name": "Timewarped Wallow"
+  },
+  "BG37_Giant_892_G": {
+   "preview": "PREVIEW_243_G",
+   "name": "Timewarped Wallow (golden)"
+  },
+  "BG37_Giant_887": {
+   "preview": "PREVIEW_244",
+   "name": "Timewarped Wisdomball"
+  },
+  "BG28_590": {
+   "preview": "PREVIEW_076",
+   "name": "Emerald Proto-Whelp"
+  },
+  "BG28_590_G": {
+   "preview": "PREVIEW_076_G",
+   "name": "Emerald Proto-Whelp (golden)"
+  },
+  "BG37_HERO_300": {
+   "preview": "PREVIEW_300",
+   "name": "Vanessa the Ringleader"
+  },
+  "BG37_HERO_301": {
+   "preview": "PREVIEW_301",
+   "name": "Eternus"
+  }
+ },
+ "real_names": {
+  "BG28_590": "Emerald Proto-Whelp",
+  "BG28_590_G": "Emerald Proto-Whelp",
+  "BG37_001": "Obsessive Artisan",
+  "BG37_001_G": "Obsessive Artisan",
+  "BG37_005": "Hardy Felhound",
+  "BG37_005_G": "Hardy Felhound",
+  "BG37_006": "Nonchalant Napper",
+  "BG37_006_G": "Nonchalant Napper",
+  "BG37_007": "Pain Promoter",
+  "BG37_007_G": "Pain Promoter",
+  "BG37_008": "Imp-erial",
+  "BG37_008_G": "Imp-erial",
+  "BG37_009": "Future Fighter",
+  "BG37_009_G": "Future Fighter",
+  "BG37_011": "Scaled Sovereign",
+  "BG37_011_G": "Scaled Sovereign",
+  "BG37_012": "Twilight Traverser",
+  "BG37_012_G": "Twilight Traverser",
+  "BG37_013": "Thunder Knight",
+  "BG37_013_G": "Thunder Knight",
+  "BG37_014": "Land Upheaver",
+  "BG37_014_G": "Land Upheaver",
+  "BG37_015": "Tsunami Surfer",
+  "BG37_015_G": "Tsunami Surfer",
+  "BG37_016": "Effusive Dancer",
+  "BG37_016_G": "Effusive Dancer",
+  "BG37_018": "Prototype Builder",
+  "BG37_018_G": "Prototype Builder",
+  "BG37_019": "Hammer Hero",
+  "BG37_019_G": "Hammer Hero",
+  "BG37_022": "Gorloc Gardener",
+  "BG37_022_G": "Gorloc Gardener",
+  "BG37_023": "Bloodfin Scholar",
+  "BG37_023_G": "Bloodfin Scholar",
+  "BG37_031": "Hostile Haggler",
+  "BG37_031_G": "Hostile Haggler",
+  "BG37_033": "Freedom Fighter",
+  "BG37_033_G": "Freedom Fighter",
+  "BG37_034": "Voidtouched Geopriestess",
+  "BG37_034_G": "Voidtouched Geopriestess",
+  "BG37_035": "Dauntless Adventurer",
+  "BG37_035_G": "Dauntless Adventurer",
+  "BG37_037": "Tenacious Thorn-witch",
+  "BG37_037_G": "Tenacious Thorn-witch",
+  "BG37_038": "Brutal Bristlethorn",
+  "BG37_038_G": "Brutal Bristlethorn",
+  "BG37_039": "Saronite Colossus",
+  "BG37_039_G": "Saronite Colossus",
+  "BG37_041": "Patrolling Gargoyle",
+  "BG37_041_G": "Patrolling Gargoyle",
+  "BG37_042": "Crypt Crawler",
+  "BG37_042_G": "Crypt Crawler",
+  "BG37_049": "Tainted Tormentor",
+  "BG37_049_G": "Tainted Tormentor",
+  "BG37_050": "Erupting Eyestalk",
+  "BG37_050_G": "Erupting Eyestalk",
+  "BG37_051": "Underrot Infestor",
+  "BG37_051_G": "Underrot Infestor",
+  "BG37_052": "Shambling Shadowfiend",
+  "BG37_052_G": "Shambling Shadowfiend",
+  "BG37_054": "Vindictive Preacher",
+  "BG37_054_G": "Vindictive Preacher",
+  "BG37_110": "Ossifier",
+  "BG37_110_G": "Ossifier",
+  "BG37_170": "Timewarped Muscle-o-Tron",
+  "BG37_170_G": "Timewarped Muscle-o-Tron",
+  "BG37_173": "Surging Sanctifier",
+  "BG37_173_G": "Surging Sanctifier",
+  "BG37_176": "Timewarped Hardlight",
+  "BG37_176_G": "Timewarped Hardlight",
+  "BG37_178": "Light Generator",
+  "BG37_178_G": "Light Generator",
+  "BG37_180": "Bot Launcher",
+  "BG37_180_G": "Bot Launcher",
+  "BG37_181": "Timewarped Mecherel",
+  "BG37_181_G": "Timewarped Mecherel",
+  "BG37_182": "Defense Mechanism",
+  "BG37_182_G": "Defense Mechanism",
+  "BG37_231": "Crooked Banker",
+  "BG37_231_G": "Crooked Banker",
+  "BG37_232": "Ruthless Pursuer",
+  "BG37_232_G": "Ruthless Pursuer",
+  "BG37_238": "Cut-rate Crewman",
+  "BG37_238_G": "Cut-rate Crewman",
+  "BG37_304": "Timeless Mount",
+  "BG37_304_G": "Timeless Mount",
+  "BG37_311": "Dragonstorm",
+  "BG37_312": "Temple Keeper",
+  "BG37_312_G": "Temple Keeper",
+  "BG37_314": "Ambitious Cannoneer",
+  "BG37_314_G": "Ambitious Cannoneer",
+  "BG37_318": "Eclectic Musician",
+  "BG37_318_G": "Eclectic Musician",
+  "BG37_320": "Goldrinn's Blessing",
+  "BG37_321": "Cunning Chameleon",
+  "BG37_321_G": "Cunning Chameleon",
+  "BG37_322": "Great Wolf Cub",
+  "BG37_322_G": "Great Wolf Cub",
+  "BG37_323": "Ribbiting Magician",
+  "BG37_323_G": "Ribbiting Magician",
+  "BG37_324": "Loti, Devilsaur Form",
+  "BG37_324_G": "Loti, Devilsaur Form",
+  "BG37_325": "Young Mukla",
+  "BG37_325_G": "Young Mukla",
+  "BG37_326": "Flying Monkey",
+  "BG37_326_G": "Flying Monkey",
+  "BG37_327": "Great Direwolf",
+  "BG37_327_G": "Great Direwolf",
+  "BG37_328": "Elder Moonbeast",
+  "BG37_328_G": "Elder Moonbeast",
+  "BG37_330": "U'cha the Mighty",
+  "BG37_330_G": "U'cha the Mighty",
+  "BG37_330_Gt": "Monkey",
+  "BG37_330t": "Monkey",
+  "BG37_400": "Patron Gatherer",
+  "BG37_400_G": "Patron Gatherer",
+  "BG37_510": "Merciless Warden",
+  "BG37_510_G": "Merciless Warden",
+  "BG37_512": "Faceless Necromancer",
+  "BG37_512_G": "Faceless Necromancer",
+  "BG37_514": "Ominous Ooze",
+  "BG37_514_G": "Ominous Ooze",
+  "BG37_515": "Timewarped Replicator",
+  "BG37_515_G": "Timewarped Replicator",
+  "BG37_516": "Timewarped Cutlassier",
+  "BG37_516_G": "Timewarped Cutlassier",
+  "BG37_521": "Sickly Ooze",
+  "BG37_521_G": "Sickly Ooze",
+  "BG37_862": "Squirky",
+  "BG37_862_G": "Squirky",
+  "BG37_863": "Greymist Infiltrator",
+  "BG37_863_G": "Greymist Infiltrator",
+  "BG37_864": "Ambitious Recruit",
+  "BG37_864_G": "Ambitious Recruit",
+  "BG37_870": "Graveyard Skulker",
+  "BG37_870_G": "Graveyard Skulker",
+  "BG37_871": "Scaretaker",
+  "BG37_871_G": "Scaretaker",
+  "BG37_876": "Shackled Shade",
+  "BG37_876_G": "Shackled Shade",
+  "BG37_883": "Wave Watcher",
+  "BG37_883_G": "Wave Watcher",
+  "BG37_886": "Crafty Cookfire",
+  "BG37_886_G": "Crafty Cookfire",
+  "BG37_887": "Driftaway Djinni",
+  "BG37_887_G": "Driftaway Djinni",
+  "BG37_888": "Desert Duelist",
+  "BG37_888_G": "Desert Duelist",
+  "BG37_890": "Invocation of Water",
+  "BG37_891": "Invocation of Earth",
+  "BG37_892": "Invocation of Fire",
+  "BG37_893": "Invocation of Air",
+  "BG37_894": "Command the Elements",
+  "BG37_900": "Unholy Ritual",
+  "BG37_901": "Tumultuous Growth",
+  "BG37_Giant_170": "Timewarped Recyclebot",
+  "BG37_Giant_170_G": "Timewarped Recyclebot",
+  "BG37_Giant_171": "Timewarped Sanctifier",
+  "BG37_Giant_171_G": "Timewarped Sanctifier",
+  "BG37_Giant_172": "Timewarped Bubblebot",
+  "BG37_Giant_172_G": "Timewarped Bubblebot",
+  "BG37_Giant_230": "Timewarped Breakout",
+  "BG37_Giant_230_G": "Timewarped Breakout",
+  "BG37_Giant_231": "Timewarped Concierge",
+  "BG37_Giant_231_G": "Timewarped Concierge",
+  "BG37_Giant_232": "Timewarped Deliverer",
+  "BG37_Giant_232_G": "Timewarped Deliverer",
+  "BG37_Giant_233": "Timewarped Looter",
+  "BG37_Giant_233_G": "Timewarped Looter",
+  "BG37_Giant_300": "Timewarped Rylak",
+  "BG37_Giant_300_G": "Timewarped Rylak",
+  "BG37_Giant_301": "Timewarped Fruit Vendor",
+  "BG37_Giant_301_G": "Timewarped Fruit Vendor",
+  "BG37_Giant_302": "Timewarped Cub",
+  "BG37_Giant_302_G": "Timewarped Cub",
+  "BG37_Giant_303": "Timewarped Cage Gnawer",
+  "BG37_Giant_303_G": "Timewarped Cage Gnawer",
+  "BG37_Giant_304": "Timewarped Assistant",
+  "BG37_Giant_304_G": "Timewarped Assistant",
+  "BG37_Giant_305": "Timewarped Picky Eater",
+  "BG37_Giant_305_G": "Timewarped Picky Eater",
+  "BG37_Giant_306": "Timewarped Reverber Drake",
+  "BG37_Giant_306_G": "Timewarped Reverber Drake",
+  "BG37_Giant_307": "Timewarped Traverser",
+  "BG37_Giant_307_G": "Timewarped Traverser",
+  "BG37_Giant_400": "Timewarped Mount",
+  "BG37_Giant_400_G": "Timewarped Mount",
+  "BG37_Giant_401": "Timewarped Engineer",
+  "BG37_Giant_401_G": "Timewarped Engineer",
+  "BG37_Giant_402": "Timewarped Future Fighter",
+  "BG37_Giant_402_G": "Timewarped Future Fighter",
+  "BG37_Giant_500": "Timewarped Huhuran",
+  "BG37_Giant_500_G": "Timewarped Huhuran",
+  "BG37_Giant_502": "Timewarped Mosher",
+  "BG37_Giant_502_G": "Timewarped Mosher",
+  "BG37_Giant_503": "Timewarped Terrorguard",
+  "BG37_Giant_503_G": "Timewarped Terrorguard",
+  "BG37_Giant_520": "Timewarped Necromancer",
+  "BG37_Giant_520_G": "Timewarped Necromancer",
+  "BG37_Giant_521": "Timewarped Soldier",
+  "BG37_Giant_521_G": "Timewarped Soldier",
+  "BG37_Giant_522": "Timewarped Willbreaker",
+  "BG37_Giant_522_G": "Timewarped Willbreaker",
+  "BG37_Giant_523": "Timewarped Duke",
+  "BG37_Giant_523_G": "Timewarped Duke",
+  "BG37_Giant_524": "Timewarped Rot",
+  "BG37_Giant_524_G": "Timewarped Rot",
+  "BG37_Giant_525": "Timewarped Tumor",
+  "BG37_Giant_525_G": "Timewarped Tumor",
+  "BG37_Giant_526": "Timewarped K'Thir",
+  "BG37_Giant_526_G": "Timewarped K'Thir",
+  "BG37_Giant_528": "Timewarped Converter",
+  "BG37_Giant_528_G": "Timewarped Converter",
+  "BG37_Giant_529": "Timewarped Voidpriest",
+  "BG37_Giant_529_G": "Timewarped Voidpriest",
+  "BG37_Giant_531": "Timewarped Spawn of N'Zoth",
+  "BG37_Giant_531_G": "Timewarped Spawn of N'Zoth",
+  "BG37_Giant_532": "Timewarped Bronze Gatekeeper",
+  "BG37_Giant_532_G": "Timewarped Bronze Gatekeeper",
+  "BG37_Giant_533": "Timewarped Clunker",
+  "BG37_Giant_533_G": "Timewarped Clunker",
+  "BG37_Giant_534": "Timewarped Eye of Go'rath",
+  "BG37_Giant_534_G": "Timewarped Eye of Go'rath",
+  "BG37_Giant_535": "Timewarped Sweet Tooth",
+  "BG37_Giant_535_G": "Timewarped Sweet Tooth",
+  "BG37_Giant_801": "Timewarped Slinger",
+  "BG37_Giant_801_G": "Timewarped Slinger",
+  "BG37_Giant_805": "Timewarped Mycologist",
+  "BG37_Giant_805_G": "Timewarped Mycologist",
+  "BG37_Giant_806": "Timewarped Contortionist",
+  "BG37_Giant_806_G": "Timewarped Contortionist",
+  "BG37_Giant_810": "Timewarped Flat Tusk",
+  "BG37_Giant_810_G": "Timewarped Flat Tusk",
+  "BG37_Giant_811": "Timewarped Endurer",
+  "BG37_Giant_811_G": "Timewarped Endurer",
+  "BG37_Giant_812": "Timewarped Gem Smuggler",
+  "BG37_Giant_812_G": "Timewarped Gem Smuggler",
+  "BG37_Giant_815": "Timewarped Prophet of the Boar",
+  "BG37_Giant_815_G": "Timewarped Prophet of the Boar",
+  "BG37_Giant_816": "Timewarped Scrapsmith",
+  "BG37_Giant_816_G": "Timewarped Scrapsmith",
+  "BG37_Giant_820": "Timewarped Sergeant",
+  "BG37_Giant_820_G": "Timewarped Sergeant",
+  "BG37_Giant_822": "Timewarped Nightmare",
+  "BG37_Giant_822_G": "Timewarped Nightmare",
+  "BG37_Giant_823": "Timewarped Sabercat",
+  "BG37_Giant_823_G": "Timewarped Sabercat",
+  "BG37_Giant_825": "Timewarped Graverobber",
+  "BG37_Giant_825_G": "Timewarped Graverobber",
+  "BG37_Giant_826": "Timewarped Mirror Mage",
+  "BG37_Giant_826_G": "Timewarped Mirror Mage",
+  "BG37_Giant_830": "Timewarped Thunder Knight",
+  "BG37_Giant_830_G": "Timewarped Thunder Knight",
+  "BG37_Giant_831": "Timewarped Nether Construct",
+  "BG37_Giant_831_G": "Timewarped Nether Construct",
+  "BG37_Giant_835": "Timewarped Outpourer",
+  "BG37_Giant_835_G": "Timewarped Outpourer",
+  "BG37_Giant_836": "Timewarped Avalanche Caller",
+  "BG37_Giant_836_G": "Timewarped Avalanche Caller",
+  "BG37_Giant_880": "Timewarped Piggy Bank",
+  "BG37_Giant_882": "Timewarped Telescope",
+  "BG37_Giant_885": "Timewarped Fuel",
+  "BG37_Giant_886": "Timewarped Rite of Atrocity",
+  "BG37_Giant_887": "Timewarped Wisdomball",
+  "BG37_Giant_889": "Timewarped Story",
+  "BG37_Giant_891": "Timewarped Clan Trainer",
+  "BG37_Giant_891_G": "Timewarped Clan Trainer",
+  "BG37_Giant_892": "Timewarped Wallow",
+  "BG37_Giant_892_G": "Timewarped Wallow",
+  "BG37_Giant_893": "Timewarped Murozond",
+  "BG37_Giant_893_G": "Timewarped Murozond",
+  "BG37_Giant_894": "Timewarped Phalanx",
+  "BG37_Giant_894_G": "Timewarped Phalanx",
+  "BG37_Giant_895": "Timewarped Sr. Scout",
+  "BG37_Giant_895_G": "Timewarped Sr. Scout",
+  "BG37_Giant_896": "Timewarped Reflector",
+  "BG37_Giant_896_G": "Timewarped Reflector",
+  "BG37_Giant_897": "Timewarped Tickatus",
+  "BG37_Giant_897_G": "Timewarped Tickatus",
+  "BG37_Giant_899": "Timewarped Morchie",
+  "BG37_Giant_899_G": "Timewarped Morchie",
+  "BG37_Giant_900": "Timewarped Amalgadon",
+  "BG37_Giant_900_G": "Timewarped Amalgadon",
+  "BG37_Giant_901": "Timewarped Ball of Minions",
+  "BG37_Giant_901_G": "Timewarped Ball of Minions",
+  "BG37_Giant_902": "Timewarped Tour Group",
+  "BG37_Giant_902_G": "Timewarped Tour Group",
+  "BG37_Giant_910": "Timewarped Holmes",
+  "BG37_Giant_910_G": "Timewarped Holmes",
+  "BG37_Giant_910t": "No Minions",
+  "BG37_Giant_910t2": "Coin Pouch",
+  "BG37_Giant_911": "Timewarped Amalgam of the Deep",
+  "BG37_Giant_911_G": "Timewarped Amalgam of the Deep",
+  "BG37_HERO_300": "Vanessa the Ringleader",
+  "BG37_HERO_301": "Eternus",
+  "BG37_HeroPowerSpell_000": "Power of Snake Eyes",
+  "BG37_HeroPowerSpell_001": "Power of Clocksworth",
+  "BG37_HeroPowerSpell_003": "Power of Buttons",
+  "BG37_HeroPowerSpell_004": "Power of Murozond",
+  "BG37_HeroPowerSpell_005": "Power of Zerek"
+ }
+}

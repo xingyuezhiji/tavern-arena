@@ -1,0 +1,7 @@
+# 由 build_package.sh 再生的大文件不入库（源都在仓库其他位置）
+warmstart/
+taverngym_372_src/
+__pycache__/
+data/recommendation-20261030.json
+data/firestone_372_library.jsonl
+data/bg37_id_map.json
