@@ -1209,6 +1209,30 @@
   "BG37_HERO_301": {
    "preview": "PREVIEW_301",
    "name": "Eternus"
+  },
+  "BG37_330t": {
+   "preview": "PREVIEW_061t",
+   "name": "Monkey"
+  },
+  "BGFYM_009": {
+   "preview": "PREVIEW_077",
+   "name": "N'Zoth"
+  },
+  "BGFYM_009_G": {
+   "preview": "PREVIEW_077_G",
+   "name": "N'Zoth (golden)"
+  },
+  "BG36_305": {
+   "preview": "PREVIEW_078",
+   "name": "Growing Ooze"
+  },
+  "BG36_305_G": {
+   "preview": "PREVIEW_078_G",
+   "name": "Growing Ooze (golden)"
+  },
+  "BG_UNG_999t2t1": {
+   "preview": null,
+   "name": "Plant"
   }
  },
  "real_names": {

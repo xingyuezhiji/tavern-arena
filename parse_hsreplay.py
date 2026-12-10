@@ -11,11 +11,14 @@ Verified semantics (firestone_37_2_20261207, buildNumber 258741, single-view log
   * shop   = zone 1 (BG has no hand); bought minions leave (logged).
   * trinkets = CARDTYPE 202=42 (any zone, dedup, <=2).
   * hero   = CARDTYPE 202=3 entity.
-- Opponent: only revealed around phase 17 (zone 1, full atk/hp/pos). Entities
-  persist across rounds and opponent-side removals (sales/deaths) are NOT always
-  logged => reconstruct best-effort: revealed-this-round entities upsert a
-  persistent board; at commit keep entities still in zone 1, <=7, else drop.
-- Golden: PREMIUM tag 271 != 0 -> "*" prefix. Enchantments (suffix 'e') dropped.
+- Opponent: NOT exported. Single-view logs only reveal the opponent around
+  phase 17 (zone 1), and those entities are stale (shop leftovers / combat
+  copies: at T12 opp p50 is ~6% of main p50). True combat warbands live in
+  zone-5 SETASIDE copies that accumulate across rounds and are not reliably
+  reconstructable. The library only needs boards real players actually had,
+  which is exactly the main rows (every player is a main in their own log).
+- Golden: PREMIUM tag 271 == 1 -> "*" prefix (3/4 are shop display states).
+  Enchantments (suffix 'e') dropped.
 
 Output rows (jsonl), AutoTavern real_library-compatible:
   {"split","turn","who","total","board":[{card,atk,hp,pos}],"trinkets","hero","game"}
@@ -44,7 +47,7 @@ def _clean_card(card: str, premium) -> str | None:
         return None
     if card.endswith(('e', 'pe')):          # enchantments
         return None
-    if premium and premium != '0':
+    if premium == '1':                       # 1=golden; 3/4 are shop display states
         return '*' + card
     return card
 
@@ -74,7 +77,6 @@ def parse_replay(path: Path):
     ents: dict[str, dict] = {}
     turn = 0
     phase = None
-    opp_board: dict[str, int] = {}          # eid -> pos (revealed)
     rows: list[dict] = []
     skipped = Counter()
     hero_card = None
@@ -82,6 +84,11 @@ def parse_replay(path: Path):
     def apply(el, d):
         for t in el.findall('Tag'):
             d[t.get('tag')] = t.get('value')
+        # TagChange stores tag/value as ATTRIBUTES (verified: 251k/round),
+        # FullEntity/ShowEntity use <Tag> children; handle both.
+        tv, vv = el.get('tag'), el.get('value')
+        if tv is not None and vv is not None:
+            d[tv] = vv
 
     def minions_of(pid: str, zone: str):
         out = []
@@ -117,9 +124,19 @@ def parse_replay(path: Path):
         if turn <= 0:
             skipped['turn0'] += 1
             return
+        # XML TURN runs at 2x the real round counter (verified against
+        # Firestone round counts: 30/15, 32/16, 26/13). The odd XML TURN
+        # block is the recruit phase (step 9->10 shopping, tens of seconds);
+        # the even block is the combat-phase cycle (0.04s fake action,
+        # zone-6 polluted by combat copies). Keep odd blocks only and
+        # remap: real_round = (xml_turn + 1) // 2.
+        if turn % 2 == 0:
+            skipped['even_combat_block'] += 1
+            return
+        real_turn = (turn + 1) // 2
         board, shop, trinkets = snapshot_main()
         if 1 <= len(board) <= 7:
-            rows.append({"split": "train", "turn": turn, "who": "main",
+            rows.append({"split": "train", "turn": real_turn, "who": "main",
                          "total": sum(int(e['47']) + int(e['45']) for e, _ in board),
                          "board": [{"card": c, "atk": int(e['47']), "hp": int(e['45']),
                                     "pos": i + 1} for i, (e, c) in enumerate(board)],
@@ -129,29 +146,10 @@ def parse_replay(path: Path):
                          "game": path.stem, "src": "firestone_372"})
         elif board:
             skipped['main_bad_size'] += 1
-        # opponent best-effort
-        opp = []
-        for eid, pos in opp_board.items():
-            e = ents.get(eid)
-            if e is None or e.get('49') != '1' or e.get('47') is None or e.get('45') is None:
-                continue
-            card = _clean_card(e.get('card') or '', e.get('271'))
-            if card is None:
-                continue
-            opp.append((pos, eid, e, card))
-        if 1 <= len(opp) <= 7:
-            opp.sort(key=lambda t: (t[0], t[1]))
-            rows.append({"split": "train", "turn": turn, "who": "opp",
-                         "total": sum(int(e['47']) + int(e['45']) for _, _, e, _ in opp),
-                         "board": [{"card": c, "atk": int(e['47']), "hp": int(e['45']),
-                                    "pos": i + 1} for i, (_, _, e, c) in enumerate(opp)],
-                         "shop": [], "trinkets": [], "hero": None,
-                         "game": path.stem, "src": "firestone_372"})
-        elif opp:
-            skipped['opp_bad_size'] += 1
-
-    def is_opp(v):
-        return v and v != main_pid
+        # opponent rows are NOT exported: single-view zone-1 reveals are stale
+        # (verified T12 opp p50 ~6% of main p50) and zone-5 combat copies
+        # accumulate across rounds. Every real player appears as `main` in
+        # their own log, so main rows alone already cover the full population.
 
     for el in events:
         if el.tag == 'FullEntity':
@@ -161,16 +159,10 @@ def parse_replay(path: Path):
             pid = d.get('50')
             if hero_card is None and pid == main_pid and d.get('202') == '3':
                 hero_card = _clean_card(d['card'], None)
-            if is_opp(pid) and d.get('202') == '4' and d.get('47') is not None \
-                    and d.get('49') == '1':
-                opp_board[el.get('id')] = int(d.get('263') or 0)
         elif el.tag == 'ShowEntity':
             d = ents.setdefault(el.get('entity'), {'card': ''})
             if el.get('cardID'):
                 d['card'] = el.get('cardID')
-                if is_opp(d.get('50')) and d.get('202') == '4' and d.get('47') is not None \
-                        and d.get('49') == '1':
-                    opp_board[el.get('entity')] = int(d.get('263') or 0)
         else:  # TagChange
             eid = el.get('entity')
             if eid == game_eid:
@@ -191,7 +183,6 @@ def parse_replay(path: Path):
             phase = '12-committed'      # once per round
 
     info = {"rows": len(rows), "main": sum(1 for r in rows if r['who'] == 'main'),
-            "opp": sum(1 for r in rows if r['who'] == 'opp'),
             "skipped": dict(skipped), "turns": turn, "hero": hero_card}
     return rows, info
 
